@@ -13,6 +13,9 @@ Solution
 
 This application accepts soil-related information, converts soil types into agricultural parameters, analyzes environmental conditions, and uses a trained Machine Learning model to recommend crops that are most likely to grow successfully.
 
+<img width="1185" height="630" alt="Screenshot 2026-06-25 183059" src="https://github.com/user-attachments/assets/5c2f2a69-ca0e-4e10-9067-85fcc5a7a4fa" />
+
+
 Key Features
 Soil type mapping and conversion
 NPK (Nitrogen, Phosphorus, Potassium) estimation
