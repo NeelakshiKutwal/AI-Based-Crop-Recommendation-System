@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Crop Recommendation</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌾 AI Smart Crop Advisor</h1>
+
+<div class="card">
+
+<label>Soil Type</label>
+
+<select id="soil">
+<option>Black</option>
+<option>Red</option>
+<option>Clay</option>
+<option>Sandy</option>
+<option>Loamy</option>
+</select>
+
+
+<label>Village</label>
+
+<input type="text" id="village" placeholder="Enter village name">
+
+
+<label>Season</label>
+
+<select id="season">
+<option>Summer</option>
+<option>Winter</option>
+<option>Monsoon</option>
+</select>
+
+
+<label>Water Supply</label>
+
+<select id="water">
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+</select>
+
+
+<button onclick="predictCrop()">Predict Best Crops</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

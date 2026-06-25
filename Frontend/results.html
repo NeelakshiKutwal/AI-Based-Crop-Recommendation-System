@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Recommended Crops</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>🌾 Best Crops For Your Farm</h1>
+
+<div id="cropContainer"></div>
+
+<script>
+try {
+    let crops = JSON.parse(localStorage.getItem("crops") || "[]")
+    
+    // ✅ SAFE: Check if crops exists and is array
+    if (!crops || !Array.isArray(crops) || crops.length === 0) {
+        document.getElementById("cropContainer").innerHTML = 
+            "<p>No crops predicted. <a href='/'>← Predict Again</a></p>"
+        console.log("No crops in storage")
+        throw new Error("No crops")
+    }
+    
+    console.log("Crops found:", crops)
+    
+    // Remove debug paragraph after check
+    let container = document.getElementById("cropContainer")
+    crops.forEach(crop => {
+        let card = document.createElement("div")
+        card.className = "cropCard"
+        card.innerHTML = `
+            <h2>${crop[0]}</h2>
+            <p>Suitability: ${(crop[1]*100).toFixed(1)}%</p>
+        `
+        container.appendChild(card)
+    })
+    
+} catch (error) {
+    console.error("Results error:", error)
+    document.getElementById("cropContainer").innerHTML += 
+        "<p>Error loading results. <a href='/'>Try again</a></p>"
+}
+</script>
+
+</body>
+
+</html>
